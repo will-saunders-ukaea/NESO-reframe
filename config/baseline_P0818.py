@@ -22,7 +22,7 @@ site_configuration = {
                         "dpcpp",
                     ],
                     "prepare_cmds": [
-                        "source ~/venvs/spack/v0.23",
+                        "source ~/venvs/spack/v1.0.1",
                         "source /etc/profile.d/modules.sh",
                         "export CL_CONFIG_CPU_TARGET_ARCH=corei7-avx",
                         "export ACPP_ADAPTIVITY_LEVEL=0",
@@ -59,7 +59,7 @@ site_configuration = {
             "features": [],
             "extras": {
                 "NUM_BUILD_WORKERS": 24,
-                "NUM_MPI_RANKS": 16,
+                "NUM_MPI_RANKS": 8,
                 "REFRAME_ENV": "dpcpp",
                 "env_vars": {
                     "OMP_NUM_THREADS": 2,
@@ -69,8 +69,8 @@ site_configuration = {
             },
             "modules": [
                 # fixes the sycl-ls not working with spack
-                "intel-oneapi-compilers/2024.2.1-gcc-13.2.0-j6iedmj",
-                "intel-oneapi-mpi/2021.14.0-oneapi-2024.2.1-pzfb27j",
+                "intel-oneapi-compilers/2025.2.0-none-none-7jirzir",
+                "intel-oneapi-mpi/2021.16.0-none-none-vcyh2ux",
             ],
         },
         {

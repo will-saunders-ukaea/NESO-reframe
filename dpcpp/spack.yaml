@@ -1,12 +1,11 @@
 spack:
   specs:
-    - neso%oneapi ^dpcpp ^intel-oneapi-mpi%oneapi ^intel-oneapi-mkl%oneapi ^py-cython%oneapi ^nektar%oneapi
+    - neso%oneapi ^dpcpp ^nektar^intel-oneapi-mkl ^intel-oneapi-mpi
   view: true
   concretizer:
     unify: true
   repos:
-    - ../../NESO-Spack
-    - $spack/var/spack/repos/builtin
+    neso: ../../NESO-Spack
   develop:
     neso-particles:
       path: ../../NESO-reframe-stage/neso-particles

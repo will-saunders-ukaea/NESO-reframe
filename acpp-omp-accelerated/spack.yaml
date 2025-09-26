@@ -5,8 +5,7 @@ spack:
   concretizer:
     unify: true
   repos:
-    - ../../NESO-Spack
-    - $spack/var/spack/repos/builtin
+    neso: ../../NESO-Spack
   develop:
     neso-particles:
       path: ../../NESO-reframe-stage/neso-particles
