@@ -19,6 +19,7 @@ site_configuration = {
                     "environs": [
                         "acpp_omp_accelerated",
                         "acpp_cuda_llvm",
+                        "acpp_cuda_nvcxx",
                         "dpcpp",
                     ],
                     "prepare_cmds": [
@@ -83,6 +84,22 @@ site_configuration = {
                 "NUM_BUILD_WORKERS": 24,
                 "NUM_MPI_RANKS": 4,
                 "REFRAME_ENV": "acpp-cuda-llvm",
+                "env_vars": {
+                    "OMP_NUM_THREADS": 2,
+                },
+            },
+            "modules": [],
+        },
+        {
+            "name": "acpp_cuda_nvcxx",
+            "features": ["sycl"],
+            "cc": "gcc",
+            "cxx": "g++",
+            "features": [],
+            "extras": {
+                "NUM_BUILD_WORKERS": 24,
+                "NUM_MPI_RANKS": 4,
+                "REFRAME_ENV": "acpp-cuda-nvcxx",
                 "env_vars": {
                     "OMP_NUM_THREADS": 2,
                 },
